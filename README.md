@@ -1,6 +1,6 @@
 # Hi, I'm Sivasubramanian Ramani (Siva / SPARK · Sisu Park)
 
-Research Postdoctoral Fellow in the Department of Ophthalmology at the **Wilmer Eye Institute, Johns Hopkins University School of Medicine**, working in neurobiology, glial biology, stem cell differentiation, organoids/assembloids, and computational multi-omics.
+Postdoctoral Research Fellow in the Department of Ophthalmology at the **Wilmer Eye Institute, Johns Hopkins University School of Medicine**, working in neurobiology, glial biology, stem cell differentiation, organoids/assembloids, and computational multi-omics.
 
 ## Research Focus
 - **Glial Biology, Organoids & Assembloids:** Human pluripotent stem cell differentiation (hESCs and hiPSCs into astrocytes, microglia, OPCs, and oligodendrocytes), neural organoids and assembloids, and transgenic mouse models, building on prior work with mESCs, cochlear hair cell organoids, skeletal muscle satellite cell organoids, gut organoids, and *ex vivo* tissue/gut cultures.
